@@ -449,5 +449,12 @@
     "steamAppId": 47890,
     "image": "/images/sims3.jpg",
     "website": "https://www.ea.com/games/the-sims/the-sims-3"
-  }
+  },
+  {
+  "id": "prism-launcher",
+  "name": "Prism Launcher",
+  "description": "An open-source Minecraft launcher with the ability to manage multiple instances, accounts and mods.",
+  "tier": "borked",
+  "website": "https://prismlauncher.org/"
+}
 ]
